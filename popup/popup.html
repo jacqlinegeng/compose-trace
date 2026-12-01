@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Compose Trace</title>
+<link rel="stylesheet" href="../ui/ui.css">
+</head>
+<body>
+<main class="popup">
+  <div class="row" style="justify-content:space-between;align-items:center">
+    <strong>Compose Trace</strong><span class="pill" id="status">…</span>
+  </div>
+
+  <div id="notEnrolled" class="stack" hidden>
+    <p class="fine">You haven't joined the study yet.</p>
+    <button class="primary" id="openConsent" type="button">Read consent and join</button>
+  </div>
+
+  <div id="enrolled" class="stack" hidden>
+    <dl class="kv">
+      <dt>Study ID</dt><dd><code id="pid"></code></dd>
+      <dt id="armLabel">Study arm</dt><dd id="arm"></dd>
+      <dt>Suggestions from</dt><dd id="source"></dd>
+      <dt>Waiting to upload</dt><dd id="queued"></dd>
+      <dt>Uploaded</dt><dd id="sent"></dd>
+      <dt>Last upload</dt><dd id="last"></dd>
+    </dl>
+    <div class="card" id="diag" hidden>
+      <span class="fine" id="diagText"></span>
+    </div>
+    <div class="row">
+      <button id="pause" type="button">Pause recording</button>
+      <button id="flush" type="button">Upload now</button>
+    </div>
+    <div class="row">
+      <button id="copy" type="button">Copy my recent data</button>
+      <button id="withdraw" class="danger" type="button">Withdraw</button>
+    </div>
+    <p class="fine" id="note"></p>
+  </div>
+
+  <div id="withdrawn" class="stack" hidden>
+    <p class="fine">You have withdrawn. Nothing is being recorded.</p>
+  </div>
+</main>
+<script type="module" src="popup.js"></script>
+</body>
+</html>

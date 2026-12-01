@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Compose Trace test page</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1a1a1b; }
+  .box { border: 1px solid #ccc; border-radius: 12px; padding: 12px; display: grid; gap: 10px; margin-bottom: 28px; }
+  textarea { width: 100%; min-height: 90px; font: inherit; border: 0; resize: vertical; outline: none; }
+  [contenteditable] { min-height: 70px; outline: none; }
+  .bar { display: flex; justify-content: flex-end; }
+  button { font: 600 14px system-ui; border-radius: 999px; padding: 7px 16px; border: 0; background: #0b57d0; color: #fff; cursor: pointer; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: #666; margin: 0; }
+</style>
+</head>
+<body>
+  <h1>Compose Trace test page</h1>
+  <p>Local stand-in for the two editor types the extension has to handle: a plain textarea (Reddit's markdown mode) and a contenteditable editor (X, Reddit's rich text mode).</p>
+
+  <form class="box" id="reddit" onsubmit="event.preventDefault(); this.querySelector('textarea').value='';">
+    <h2>Reddit-style comment (textarea)</h2>
+    <textarea id="reddit-box" placeholder="Add a comment"></textarea>
+    <div class="bar"><button type="submit">Comment</button></div>
+  </form>
+
+  <div class="box" id="x">
+    <h2>X-style reply (contenteditable)</h2>
+    <div id="x-box" contenteditable="true" role="textbox" aria-multiline="true" data-testid="tweetTextarea_0"></div>
+    <div class="bar"><button type="button" data-testid="tweetButtonInline" onclick="document.getElementById('x-box').textContent=''">Reply</button></div>
+  </div>
+</body>
+</html>

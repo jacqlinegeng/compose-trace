@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compose Trace · Join the study</title>
+<link rel="stylesheet" href="../ui/ui.css">
+</head>
+<body>
+<main class="page">
+  <p class="eyebrow">Research study · consent</p>
+  <h1>Writing with AI suggestions on Reddit and X</h1>
+
+  <section id="consent" class="stack">
+    <p>This extension is part of a research study on how people write online when AI suggestions are available. Please read what it does before you decide.</p>
+    <h2>What happens if you join</h2>
+    <ul>
+      <li>You are randomly assigned to one version of the extension. Some versions show writing suggestions under the comment box on Reddit and X; one shows none.</li>
+      <li>You keep posting the way you normally do. Suggestions only appear after you pause, and you can insert or ignore each one.</li>
+    </ul>
+    <h2>What is recorded</h2>
+    <ul>
+      <li>Writing behaviour in comment and post boxes on reddit.com and x.com only: when you start writing, how many characters you add or delete, pastes, and which suggestions you see, insert, or dismiss.</li>
+      <li>The final text of posts and comments you submit while the extension is on.</li>
+      <li>Nothing from other websites, private messages you do not write in these boxes, your passwords, or your browsing history.</li>
+    </ul>
+    <h2>Your choices</h2>
+    <ul>
+      <li>You can pause recording or withdraw at any time from the extension's toolbar button. Withdrawing stops all recording and deletes the data stored on this device.</li>
+      <li>Data is stored under a random study ID, not your name or account handle.</li>
+    </ul>
+    <label class="check"><input type="checkbox" id="age"> I am 18 or older.</label>
+    <label class="check"><input type="checkbox" id="agree"> I have read the above and agree to take part.</label>
+    <div class="row"><button id="join" class="primary" type="button" disabled>Join the study</button></div>
+    <p class="fine">Consent version <span id="cv"></span>. Questions about the study go to the research team listed in your invitation.</p>
+  </section>
+
+  <section id="done" class="stack" hidden>
+    <h2>You're all set</h2>
+    <p>The extension is now active on reddit.com and x.com. Write as you normally would. You can check its status, pause it, or withdraw from the toolbar button.</p>
+    <p class="fine">Study ID <code id="pid"></code></p>
+  </section>
+
+  <section id="gone" class="stack" hidden>
+    <h2>You have withdrawn</h2>
+    <p>Recording is off and data on this device has been deleted. You can remove the extension from chrome://extensions.</p>
+  </section>
+</main>
+<script type="module" src="onboarding.js"></script>
+</body>
+</html>

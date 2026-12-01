@@ -1,0 +1,5 @@
+node_modules/
+analysis/sample_events.jsonl
+analysis/report/participants.csv
+__pycache__/
+.DS_Store

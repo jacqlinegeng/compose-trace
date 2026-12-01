@@ -118,4 +118,4 @@ python analysis/analyze.py analysis/sample_events.jsonl --out analysis/report
 
 ## Credits
 
-Built by Jacqline Geng with Claude Code. MIT licensed.
+Built by Jacqline Geng. MIT licensed.
